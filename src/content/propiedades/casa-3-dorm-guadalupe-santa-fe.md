@@ -39,7 +39,7 @@ fotos:
 destacada: false
 ---
 
-Ideal Familias: Venta de casa interna con 3 dormitorios, en zona residencial. ubicada en calle Pavón entre Dorrego y Avenida General Paz, proporciona la tranquilidad de barrio con una rápida salida a una de las avenidas mas importantes de la ciudad, y cercana a Facultades (UTN, U. Cátólica), banco, colegios, jardines y comercios. La propiedad se distribuye con 3 dormitorios, cocina separada aireando al patio, estar bien iluminado con ventilación cruzada, baño, distribuidor, lavadero cubierto con doble ingreso y patio con asador. Cuenta con todos los servicios. Es de mencionar que ya se cuenta con espacio en cochera cruzando la calle.
+Ideal Familias: Venta de casa interna con 3 dormitorios, en zona residencial. ubicada en calle Pavón entre Dorrego y Avenida General Paz, proporciona la tranquilidad de barrio con una rápida salida a una de las avenidas mas importantes de la ciudad, y cercana a Facultades (UTN, U. Cátólica), banco, colegios, jardines y comercios. La propiedad se distribuye con 3 dormitorios, cocina separada aireando al patio, estar bien iluminado con ventilación cruzada, baño, distribuidor, lavadero cubierto con doble ingreso y patio con asador. Cuenta con todos los servicios. Es de mencionar que ya se cuenta con espacio alquilado en cochera cruzando la calle.
 La propiedad está habitada y se vende a condición de la compra de otra propiedad. También tiene en proceso la mensura para su apto a crédito hipotecario y tiene iniciada la declaratoria de herederos.
 Superficie 138m2 / cubiertos 102m2  
 
