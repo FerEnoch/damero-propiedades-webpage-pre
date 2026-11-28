@@ -4,7 +4,7 @@ descripcion: "Oportunidad inversores/desarrolladores, casa con gran potencial en
 slug: "9_de_julio_4600"
 operacion: "venta"
 tipo: "casa"
-precio: 115000
+precio: 105000
 moneda: "USD"
 habitaciones: 3
 cochera: false
