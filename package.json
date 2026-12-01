@@ -24,8 +24,8 @@
     "install:frozen": "pnpm install --frozen-lockfile"
   },
   "dependencies": {
-    "astro": "7.4.12",
-    "maplibre-gl": "6.18.0"
+    "astro": "7.4.13",
+    "maplibre-gl": "6.20.0"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1"
