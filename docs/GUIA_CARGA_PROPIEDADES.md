@@ -182,6 +182,7 @@ Todos los campos son **obligatorios**, salvo los dos que dicen "(opcional)".
 | `tipo` | El tipo de propiedad. | Texto. Ej.: `"casa"`, `"departamento"`, `"lote"`. |
 | `precio` | El precio. | Número, **sin comillas y sin puntos de miles**. Ej.: `95000`, no `"95.000"`. |
 | `moneda` | La moneda del precio. | Solo `"USD"` o `"ARS"`. |
+| `expensas` | **(opcional)** Expensas mensuales, solo si aplica. | Número. Si no aplica, se **omite** el campo. |
 | `habitaciones` | Cantidad de ambientes. | Número. Si no aplica (ej.: un lote), se pone `0`. |
 | `cochera` | Si tiene cochera. | `true` (sí) o `false` (no). También admite un número. |
 | `caracteristicas` | Lista de características. | Lista entre corchetes, con palabras con guiones. Ej.: `["patio", "parrilla"]`. |
@@ -191,7 +192,6 @@ Todos los campos son **obligatorios**, salvo los dos que dicen "(opcional)".
 | `map_lon` | Longitud de la **ubicación exacta** de la propiedad. | Número. Ver la nota del mapa. |
 | `whatsapp` | El número de WhatsApp del agente para esta propiedad. | Texto entre comillas. No inventes un número (ver abajo). |
 | `fotos` | La lista de fotos (ver Parte 3). | Lista. Puede quedar vacía: `[]`. |
-| `expensas` | **(opcional)** Expensas mensuales, solo si aplica. | Número. Si no aplica, se **omite** el campo. |
 | `destacada` | **(opcional)** Si aparece destacada en la página de inicio. | `true` o `false`. Si no se pone, es `false`. |
 
 Notas importantes:
@@ -234,6 +234,7 @@ operacion: "venta"
 tipo: "casa"
 precio: 118000
 moneda: "USD"
+# expensas:
 habitaciones: 3
 cochera: true
 caracteristicas: ["patio", "parrilla"]
@@ -267,6 +268,13 @@ En ese ejemplo:
   Guadalupe, Santa Fe." (el campo `descripcion`).
 - La **descripción larga** es "La propiedad se ubica en barrio Guadalupe,
   Santa Fe. Cuenta con patio, parrilla y cochera." (el texto de abajo).
+- **Expensas mensuales:** si corresponden, quitá el `#` de la línea
+  `# expensas:` y anotá el monto como número, sin comillas ni separadores de
+  miles. Por ejemplo, `expensas: 25000` (solo para ilustrar el formato). El
+  monto aparece en el panel de precio de la página de detalle, así que no hace
+  falta repetirlo en la descripción. Si no conocés el monto, confirmalo antes
+  de cargarlo. Si no corresponde, dejá la línea comentada u omitila: el sitio
+  muestra «No aplica».
 
 > Las líneas que empiezan con `#` (como los comentarios del archivo original)
 > son notas para quien lee el archivo y no afectan el resultado.

@@ -6,6 +6,7 @@ operacion: "venta"
 tipo: "casa"
 precio: 22000
 moneda: "USD"
+# expensas:
 habitaciones: 2
 cochera: true
 caracteristicas: ["oportunidad", "op.permuta"]
