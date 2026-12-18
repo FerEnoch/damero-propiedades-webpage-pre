@@ -6,6 +6,7 @@ operacion: "venta"
 tipo: "terreno"
 precio: 520000
 moneda: "USD"
+# expensas:
 habitaciones: 0
 cochera: false
 caracteristicas: ["recoleccion", "alumbrado", "mejoras"]

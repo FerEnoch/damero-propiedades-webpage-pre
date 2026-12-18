@@ -6,6 +6,7 @@ operacion: "venta"
 tipo: "Lote"
 precio: 48500
 moneda: "USD"
+# expensas:
 habitaciones: 0
 cochera: false
 caracteristicas: ["electricidad"]
