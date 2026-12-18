@@ -6,6 +6,7 @@ operacion: "alquiler"
 tipo: "casa"
 precio: 950000
 moneda: "ARS"
+# expensas:
 habitaciones: 3
 cochera: true
 caracteristicas: ["piscina", "hogar", "jacuzzi"]
