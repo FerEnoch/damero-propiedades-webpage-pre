@@ -6,6 +6,7 @@ operacion: "alquiler"
 tipo: "departamento"
 precio: 900000
 moneda: "ARS"
+expensas: 54000
 habitaciones: 2
 cochera: false
 caracteristicas: ["balcon", "baño en suite"]
@@ -39,8 +40,6 @@ fotos:
 
 destacada: false
 ---
-
-Expensas aproximadas: $54.000
 
 ¡Un departamento con espacios cómodos y una excelente ubicación!
 
