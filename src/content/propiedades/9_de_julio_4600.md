@@ -6,6 +6,7 @@ operacion: "venta"
 tipo: "casa"
 precio: 105000
 moneda: "USD"
+# expensas:
 habitaciones: 3
 cochera: false
 caracteristicas: ["patio", "gas", "cloacas"]
